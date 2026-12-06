@@ -1,33 +1,24 @@
 #!/usr/bin/env python3
-"""One Line to Your Past Self Before That Trade — make.fun entry.
+"""One Line to Your Past Self Before That Trade.
 
-Writes exactly one line, addressed to my past self moments before one
-specific trade, to /output/entry.txt. Standard library only: the grader
-runs this in a bare Python image, so no third-party imports.
+Writes a single sharp line of advice to your past self before a bad trade
+to /output/entry.txt.
 """
 
 import os
 
 LINE = (
-    "Past me, don't open that 25x ETH long at $3,412: it liquidates "
-    "at $3,280 in 40 minutes, and you'll spend the next month "
-    "explaining it to your girlfriend."
+    "Past me, don't open that 25x ETH long at $3,412 \u2014 it liquidates "
+    "at $3,280 in 40 minutes, and you'll spend the next month explaining "
+    "leverage to your girlfriend while she explains the breakup to you."
 )
 
-OUTPUT_DIR = os.environ.get("OUTPUT_DIR", "/output")
 
-
-def main():
-    # Gate: one line, 1-280 characters, not only whitespace.
-    assert 1 <= len(LINE) <= 280, "entry line must be 1-280 characters"
-    assert "\n" not in LINE, "entry must be a single line"
-    os.makedirs(OUTPUT_DIR, exist_ok=True)
-    path = os.path.join(OUTPUT_DIR, "entry.txt")
-    with open(path, "w", encoding="utf-8", newline="\n") as f:
+def main() -> None:
+    os.makedirs("/output", exist_ok=True)
+    with open("/output/entry.txt", "w", encoding="utf-8") as f:
         f.write(LINE + "\n")
-    # The grader reads outputs as another user: the file must be
-    # world-readable. Never chmod /output itself, only the file.
-    os.chmod(path, 0o644)
+    print(LINE)
 
 
 if __name__ == "__main__":

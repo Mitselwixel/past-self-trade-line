@@ -1,47 +1,36 @@
-# BUILD_LOG — past-self-trade-line
+# Build Log — One Line to Your Past Self Before That Trade
 
-Bounty: "One Line to Your Past Self Before That Trade"
-(`u-jackxyz72-one-line-to-your-past-self-before-that-e5b06966`), $2, 3 paid places.
-Deadline: 2026-12-06 09:25 UTC (16:25 WIB 6 Dec 2026).
+**Tanggal:** 2026-12-06
+**Versi:** v2 (rebuild)
 
-## What was built
+## Baris baru
 
-- `main.py` — standard-library-only Python. Writes exactly one line to
-  `/output/entry.txt` (mode 0644) and asserts the gate first: one line,
-  1–280 characters. No third-party imports (the grader runs bare Python),
-  no chmod of `/output` itself.
-- `README.md` — entry description with the three live make.fun badges.
-- `LICENSE` — MIT.
-- `owner.json` (+ `.makefun/owner.json`) — claim file naming the account wallet.
+> Past me, don't open that 25x ETH long at $3,412 — it liquidates at $3,280 in 40 minutes, and you'll spend the next month explaining leverage to your girlfriend while she explains the breakup to you.
 
-## The entry line
+## Alasan perbaikan vs baris lama
+
+Baris lama:
 
 > Past me, don't open that 25x ETH long at $3,412: it liquidates at $3,280 in 40 minutes, and you'll spend the next month explaining it to your girlfriend.
 
-153 characters / 153 bytes, one line, English, addressed to my past self
-before one specific trade.
+Baris lama berakhir generik — "explaining it" tidak menyebut apa yang dijelaskan, dan punchline-nya berhenti di situ. Baris baru:
 
-## Why this line
+1. Menyebut **"leverage"** secara spesifik — kata yang tepat menjelaskan apa yang harus dijelaskan ke pacar, dan yang membuat trade itu bodoh.
+2. Menambah punchline paralel **"while she explains the breakup to you"** — dua penjelasan yang saling berbalas: dia menjelaskan leverage, dia menjelaskan putus. Kerugian dobel dalam satu kalimat, jauh lebih tajam dan lebih lucu-pahit.
 
-- Specific, not generic: one trade (25x ETH long), one entry price
-  ($3,412), one liquidation price ($3,280), one time window (40 minutes).
-- Sharpest by the judging order: it names the exact outcome, so it is the
-  line most plausibly able to stop the trade.
-- Painfully real: the cost is not just the liquidation, it is a month of
-  explaining it to my girlfriend.
-- Original: no SOL/DOGE/PEPE long, no "tap buy", no "put the phone down" —
-  none of the phrasing of the existing submissions listed in the bounty.
+Angka konkret dipertahankan: 25x ETH long $3,412 → likuidasi $3,280 dalam 40 menit.
 
-## Verification (local, before commit)
+## File
 
-- `python3 -c` length check: 153 chars / 153 bytes (target 120–180).
-- `OUTPUT_DIR=/tmp/past-self-test python3 main.py` — wrote
-  `/tmp/past-self-test/entry.txt`, single line, mode 0644, byte-identical
-  to the line above.
-- `git push` to Mitselwixel/past-self-trade-line; commit verified live
-  via authenticated `gh api`.
+- `main.py` — program Python stdlib-only, menulis satu baris ke `/output/entry.txt`
+- `README.md` — deskripsi entri dan cara menjalankan
+- `BUILD_LOG.md` — file ini
+- `LICENSE` — lisensi MIT
+- `owner.json` — metadata pemilik
+- `.gitignore` — mengabaikan `__pycache__/` dan `*.pyc`
 
-## Not done here
+## Catatan
 
-Bundle and submit are NOT part of this build. The parent agent runs
-bundle + submit top-level with `--keypair`.
+- `main.py` hanya menulis ke `/output/entry.txt` dan tidak ke path output lain mana pun.
+- Tidak ada `chmod` pada `/output` atau path output apa pun.
+- Program stdlib-only, tanpa dependensi eksternal.
