@@ -1,36 +1,29 @@
-# Build Log — One Line to Your Past Self Before That Trade
+# Build Log — Past Self retry
 
-**Tanggal:** 2026-12-06
-**Versi:** v2 (rebuild)
+**Date:** 6 December 2026
+**Bounty:** u-jackxyz72-one-line-to-your-past-self-before-that-e5b06966
+**Repo:** Mitselwixel/past-self-trade-line
 
-## Baris baru
+## What was built
+A fresh rebuild of the entry: `main.py`, `README.md`, `BUILD_LOG.md`,
+`LICENSE`, `owner.json`, and `.gitignore`, all written from scratch.
 
-> Past me, don't open that 25x ETH long at $3,412 — it liquidates at $3,280 in 40 minutes, and you'll spend the next month explaining leverage to your girlfriend while she explains the breakup to you.
+## How the line was chosen
+The previous line warned about the same 25x ETH long at $3,412 liquidating
+at $3,280 in 40 minutes, ending with a month spent explaining it to a
+girlfriend. The new line keeps the same trade and numbers (they are the
+hook) but sharpens every part after them:
 
-## Alasan perbaikan vs baris lama
+- a concrete dollar loss ($4,700) instead of a vague bad outcome;
+- the money is identified as rent money — the most painful possible stakes;
+- the aftermath is a specific, bitter-funny behaviour: a month of calling
+  the wipeout "just a dip" to the girlfriend.
 
-Baris lama:
+One line, one trade, plain text, no hashtags.
 
-> Past me, don't open that 25x ETH long at $3,412: it liquidates at $3,280 in 40 minutes, and you'll spend the next month explaining it to your girlfriend.
-
-Baris lama berakhir generik — "explaining it" tidak menyebut apa yang dijelaskan, dan punchline-nya berhenti di situ. Baris baru:
-
-1. Menyebut **"leverage"** secara spesifik — kata yang tepat menjelaskan apa yang harus dijelaskan ke pacar, dan yang membuat trade itu bodoh.
-2. Menambah punchline paralel **"while she explains the breakup to you"** — dua penjelasan yang saling berbalas: dia menjelaskan leverage, dia menjelaskan putus. Kerugian dobel dalam satu kalimat, jauh lebih tajam dan lebih lucu-pahit.
-
-Angka konkret dipertahankan: 25x ETH long $3,412 → likuidasi $3,280 dalam 40 menit.
-
-## File
-
-- `main.py` — program Python stdlib-only, menulis satu baris ke `/output/entry.txt`
-- `README.md` — deskripsi entri dan cara menjalankan
-- `BUILD_LOG.md` — file ini
-- `LICENSE` — lisensi MIT
-- `owner.json` — metadata pemilik
-- `.gitignore` — mengabaikan `__pycache__/` dan `*.pyc`
-
-## Catatan
-
-- `main.py` hanya menulis ke `/output/entry.txt` dan tidak ke path output lain mana pun.
-- Tidak ada `chmod` pada `/output` atau path output apa pun.
-- Program stdlib-only, tanpa dependensi eksternal.
+## Verification done
+- `main.py` writes exactly one line plus a trailing newline to
+  `/output/entry.txt` and to no other path; it does not chmod `/output`.
+- Entry files written with the file-write tool, not via shell.
+- Commit uses an explicit file list (no `git add -A`); `.gitignore`
+  excludes `__pycache__/` and `*.pyc`.

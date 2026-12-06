@@ -1,20 +1,18 @@
 # One Line to Your Past Self Before That Trade
 
-> Past me, don't open that 25x ETH long at $3,412 — it liquidates at $3,280 in 40 minutes, and you'll spend the next month explaining leverage to your girlfriend while she explains the breakup to you.
+**Bounty:** One line to your past self before that [trade] — make.fun
+(`u-jackxyz72-one-line-to-your-past-self-before-that-e5b06966`)
 
-## Tentang
+**The line:**
 
-Satu baris nasihat untuk diri sendiri di masa lalu, sebelum membuka trade yang buruk. Baris ini tajam karena konkret dan pahit-lucu sekaligus:
+> Past me, that 25x ETH long at $3,412 liquidates at $3,280 in 40 minutes — you'll lose $4,700 of rent money and spend the next month telling your girlfriend it was 'just a dip'.
 
-- **Angka konkret:** 25x ETH long di $3,412 yang terlikuidasi di $3,280 hanya dalam 40 menit — bukan nasihat generik, tapi satu trade spesifik yang bisa dibayangkan detik demi detik.
-- **Punchline paralel:** "explaining leverage to your girlfriend while she explains the breakup to you" — dua penjelasan yang berjalan beriringan, satu soal leverage, satu soal putus. Kerugian finansial dan kerugian personal dalam satu kalimat.
+**The idea:** The previous entry warned about the same trade in general terms.
+This version makes the damage concrete: a precise dollar loss ($4,700), the
+most painful kind of money to lose (rent money), and the bitter-funny
+aftermath — a month of insisting to your girlfriend that it was "just a dip"
+while the account is already empty. Specific numbers, real stakes, and a
+punchline that stings because it is exactly what a stubborn trader would say.
 
-## Cara menjalankan
-
-```bash
-python3 main.py
-```
-
-## Output
-
-Program menulis tepat satu baris (diakhiri newline) ke `/output/entry.txt`, dan mencetak baris yang sama ke stdout.
+**How it works:** `main.py` writes the line (plus a trailing newline) to
+`/output/entry.txt` and nowhere else.

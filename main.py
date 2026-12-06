@@ -1,24 +1,19 @@
 #!/usr/bin/env python3
-"""One Line to Your Past Self Before That Trade.
+"""One line to your past self before that trade.
 
-Writes a single sharp line of advice to your past self before a bad trade
-to /output/entry.txt.
+Writes exactly one line of advice to /output/entry.txt.
 """
 
-import os
-
 LINE = (
-    "Past me, don't open that 25x ETH long at $3,412 \u2014 it liquidates "
-    "at $3,280 in 40 minutes, and you'll spend the next month explaining "
-    "leverage to your girlfriend while she explains the breakup to you."
+    "Past me, that 25x ETH long at $3,412 liquidates at $3,280 in 40 minutes — "
+    "you'll lose $4,700 of rent money and spend the next month telling your "
+    "girlfriend it was 'just a dip'."
 )
 
 
 def main() -> None:
-    os.makedirs("/output", exist_ok=True)
     with open("/output/entry.txt", "w", encoding="utf-8") as f:
         f.write(LINE + "\n")
-    print(LINE)
 
 
 if __name__ == "__main__":
